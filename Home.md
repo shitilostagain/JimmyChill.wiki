@@ -8,7 +8,7 @@
   <li>dateMaster.txt is the file with all availabe dates for stock picks</li>
   <li>rawStocksCramer.txt is the file with the raw input data for CleanTXT.py to format</li>
   <li>buyStocksCramerFormatted.txt is the file with the formatted buy recommendations</li>
-  <li>CleanTXT.py is the script that takes the raw</li>
+  <li>CleanTXT.py is the script that takes the raw html data from the stock picker and formats it</li>
 </ul>
 
 <p></p>
