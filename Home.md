@@ -1,5 +1,5 @@
 <h2>Project Description</h2>
-<p>This project will look into the recommended stock buys from Jim Cramer's "Mad Money" to determine the performance of his picks. This project compares Cramer's 1, 3, and 6 month performance to the SPY and the QQQ. The text files contain additional data that may be processed in the future for future analysis that includes runup data, day, week, and year data, as well as show segment and pick dates.</p>
+<p>This project will look into the recommended stock buys from Jim Cramer's "Mad Money" to determine the performance of his picks. This project compares Cramer's 1, 3, and 6 month performance to the SPY and the QQQ with respect to before and after the pandemic. The analysis can be found on reddit at this (LINK). The text files contain additional data that may be processed in the future for future analysis that includes runup data, day, week, and year data, as well as show segment and pick dates.</p>
 <p>All data for this project has been compiled from <a href="https://madmoney.thestreet.com/screener/index.cfm">Jim Cramer's Mad Money stock picker</a></p>
 
 <h2>Files and Update Log</h2>
@@ -21,6 +21,7 @@
   <li>analysisTXT.py generates a text file called "analysis.txt" that includes price increases of 1 day, 1 week, 1 month, 1 year, and runup price increases for 1 week and 1 month on top of the data from "buyStocksCramerFormatted.txt".</li>
   <li>buyStocksCramerFormattedHeaderless.txt is the same as buyStocksCramerFormatted.txt with the header removed for easier processing</li>
   <li>analysis.txt - see above</li>
+  <li>the .PNG files are the 1,3, and 6 M plots with respect to pre and post pandemic</li>
 </ul>
 
 <p></p>
