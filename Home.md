@@ -29,5 +29,5 @@
 <p>Update Log:</p>
 <ul>
   <li> 3/13/21: pushed formatted "Mad Money" buy data along with .py formatting script</li>
-  <li> 3/17/21: pushed all files to repo, see descriptions for what they do</li>
+  <li> 3/17/21: pushed all files to repo, see descriptions and in-file headers for what they do</li>
 </ul>
