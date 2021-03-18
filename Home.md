@@ -1,5 +1,5 @@
 <h2>Project Description</h2>
-<p>This project will look into the recommended stock buys from Jim Cramer's "Mad Money" to determine the performance of his picks. This project compares Cramer's 1, 3, and 6 month performance to the SPY and the QQQ with respect to before and after the pandemic. The analysis can be found on reddit at this (LINK). The text files contain additional data that may be processed in the future for future analysis that includes runup data, day, week, and year data, as well as show segment and pick dates.</p>
+<p>This project will look into the recommended stock buys from Jim Cramer's "Mad Money" to determine the performance of his picks. This project compares Cramer's 1, 3, and 6 month performance to the SPY and the QQQ with respect to before and after the pandemic. The analysis can be found on reddit at this <a href="https://www.reddit.com/r/wallstreetbets/comments/m7hygi/jim_cramer_professional_stock_picker_or/">link</a>. The text files contain additional data that may be processed in the future for future analysis that includes runup data, day, week, and year data, as well as show segment and pick dates.</p>
 <p>All data for this project has been compiled from <a href="https://madmoney.thestreet.com/screener/index.cfm">Jim Cramer's Mad Money stock picker</a></p>
 
 <h2>Files and Update Log</h2>
